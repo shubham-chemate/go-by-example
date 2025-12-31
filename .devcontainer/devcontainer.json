@@ -1,0 +1,12 @@
+{
+  "name": "Learning GO",
+  "image": "golang:alpine", 
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "golang.go" 
+      ]
+    }
+  },
+  "postCreateCommand": "go version" // Just a check to see it works
+}
